@@ -1,0 +1,38 @@
+/* Nusantara Sky Courier — the page is a full-screen canvas, nothing else.
+   All of the game's look is drawn in code; this file only frames it. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a141f;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#fallback {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #f8fafc;
+  background: #0a141f;
+  text-align: center;
+  padding: 24px;
+}
+
+#fallback[hidden] {
+  display: none;
+}

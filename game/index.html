@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara Sky Courier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Nusantara Sky Courier — game terbang"></canvas>
+<div id="fallback" hidden>
+  <h1>Nusantara Sky Courier</h1>
+  <p>Browser ini tidak bisa menjalankan game ini. Coba desktop Chrome terbaru.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+<script>
+  // If the module fails to load (old browser, blocked script), say so plainly.
+  window.addEventListener('error', function (event) {
+    if (!window.__game) document.getElementById('fallback').hidden = false;
+  }, true);
+</script>
+</body>
+</html>
